@@ -24,6 +24,8 @@ docker compose up --build
 docker compose exec web python manage.py seed_demo
 ```
 
+If port 8000 is busy, run `WEB_PORT=8002 docker compose up --build`.
+
 The API runs at http://localhost:8000/api/ and the Django admin at http://localhost:8000/admin/.
 
 `seed_demo` creates these users:
